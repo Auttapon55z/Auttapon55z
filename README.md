@@ -1,5 +1,5 @@
-![Uploading giphy.gif…]()
-<img width="480" height="196" alt="giphy" src="https://github.com/user-attachments/assets/fd8dabc1-05f6-4d10-b096-01f9cce5f625" />## i'm spiderman 👋
+<img width="480" height="196" alt="giphy" src="https://github.com/user-attachments/assets/b20b8828-e789-47c1-a36a-bcfb93ff90aa" />
+## i'm spiderman 🕷🕸️
 
 <!--
 **Auttapon55z/Auttapon55z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
