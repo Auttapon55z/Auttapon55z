@@ -1,4 +1,4 @@
-<img width="480" height="196" alt="giphy" src="https://github.com/user-attachments/assets/b20b8828-e789-47c1-a36a-bcfb93ff90aa" />
+<img width="240" height="100" alt="100" src="https://github.com/user-attachments/assets/e60ad6ed-3bec-4f86-a4b6-8e79c41355c9" />
 ## i'm spiderman 🕷🕸️
 
 <!--
